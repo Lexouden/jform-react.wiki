@@ -25,4 +25,3 @@ If you want to contribute to this project you can create and/or assign an issue,
 - Tests
 - Themes
 - Dependencies
-- 
