@@ -44,3 +44,10 @@ ReactDOM.render(
     dest
 )
 ```
+
+### Version Support
+Dependency | Version
+--- | ---
+Node.js [LTS](https://nodejs.org/en/about/releases/) | `14.16.1 LTS`
+Ajv | `>=8.3.0`
+React | 16
