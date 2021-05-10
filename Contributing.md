@@ -16,7 +16,8 @@ If you want to contribute to this project you can create and/or assign an issue,
 `bugfix: <issue title>`<br />
 `hotfix(<category>): <issue title>`<br />
 `hotfix: <issue title>`<br />
-*PR description contains issue nr. for tracking*
+
+*PR description contains issue nr. for tracking*<br />
 *Use version without category when issue or PR doesn't satisfy one of the below categories*
 
 ##### PR/Issue categories
