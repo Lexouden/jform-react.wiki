@@ -7,15 +7,5 @@ If you want to contribute to this project you can create and/or assign an issue,
 `bugfix/#<issue nr>-<issue title>`<br />
 `hotfix/#<issue nr>-<issue title>`<br />
 
-### Basic PR and issue name pattern
-**WIP**
-
-*PR description contains issue nr. for tracking*<br />
-*Use version without category when issue or PR doesn't satisfy one of the below categories*
-
-##### PR/Issue categories
-- Validation
-- Typing
-- Tests
-- Themes
-- Dependencies
+### Commit naming pattern
+Uses: https://www.conventionalcommits.org/en/v1.0.0/
