@@ -1,5 +1,7 @@
 Welcome to the jform-react wiki!
 
+> This package is a updated TypeScript rewrite of [liform-react](https://github.com/Limenius/liform-react) and can be used as a drop-in upgrade/replacement
+
 ## Installation
 ``` bash 
 npm install jform-react --save 
